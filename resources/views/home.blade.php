@@ -246,6 +246,20 @@
                   font-family: 'Press Start 2P', monospace; font-size: 40px; }
   @media (max-width: 600px) { .story { flex-basis: 100%; } }
 
+  /* FAQ */
+  .faq-intro { margin: -8px 0 22px; font-size: 16px; line-height: 1.6; }
+  .faq-list { max-width: 820px; display: grid; gap: 14px; margin-bottom: 26px; }
+  .faq-item { background: #fff; border: 4px solid #14142b; box-shadow: 4px 4px 0 #14142b; }
+  .faq-item summary { list-style: none; cursor: pointer; position: relative; padding: 14px 62px 14px 16px;
+                      font-weight: 700; font-size: 16px; line-height: 1.4; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after { content: '+'; position: absolute; right: 14px; top: 50%; transform: translateY(-50%);
+                             width: 30px; height: 30px; display: grid; place-items: center; background: #f4c430;
+                             border: 3px solid #14142b; font-family: 'Press Start 2P', monospace; font-size: 14px; }
+  .faq-item[open] summary::after { content: '-'; }
+  .faq-item summary:focus-visible { outline: 3px solid #1b6ca8; outline-offset: -6px; }
+  .faq-item p { margin: 0; padding: 0 16px 16px; font-size: 15px; line-height: 1.6; }
+
   .contact { font-size: 15px; line-height: 1.8; }
   .contact b { display: inline-block; min-width: 110px; }
   .contact-person { display: flex; align-items: center; gap: 32px; }
@@ -348,6 +362,7 @@
       <a href="#courses">Courses</a>
       <a href="#apply">How to apply</a>
       <a href="#stories">Stories</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
     <button class="btn play" id="to-game">Play the pirate game</button>
@@ -438,6 +453,50 @@
     </section>
 
     
+<section class="block" id="faq">
+      <h2>FAQ</h2>
+      <p class="faq-intro">Got a question and not sure who to ask? Start here.</p>
+
+      {{-- Edit the questions here: 'q' is the question, 'a' the answer. Add or remove lines freely. --}}
+      @php
+        $faqs = [
+          ['q' => "Why are the courses so cheap?",
+           'a' => "BEST groups look for funding from partners such as universities, companies and, in some countries, student unions. This support is what keeps the participation fee low for students."],
+          ['q' => "Why do some events have a fee and others do not?",
+           'a' => "The fee mostly depends on the situation of the organising BEST group and on how much support it gets from its university and student union."],
+          ['q' => "What is the maximum fee for a BEST event?",
+           'a' => "The maximum is 10 euro per day and never more than 100 euro in total. Whether you pay the full or the reduced fee depends on the country where you study. The price of each course is shown on its card."],
+          ['q' => "How is the selection done?",
+           'a' => "The organisers look at regional diversity (usually no more than one participant per city or country), your motivation letter and, sometimes, your educational background. They also try to keep a balance between male and female participants."],
+          ['q' => "Can I apply for every event?",
+           'a' => "Yes, you can, but it is not always a good idea. Some courses need previous knowledge, and a beginner course in your own field may feel too basic for you."],
+          ['q' => "How many events can I apply for in one season?",
+           'a' => "Up to three BEST Courses and three other educational or leisure events per season. You can be accepted to only one BEST Course per season."],
+          ['q' => "What should I do after I am accepted?",
+           'a' => "Follow the instructions you get from the organisers and read BEST's Never Alone Guide, which explains the next steps."],
+          ['q' => "What is the BEST Spirit?",
+           'a' => "It is hard to explain and much easier to feel. The best way to find out is to apply for a course and experience it yourself."],
+          ['q' => "What if I catch the BEST Spirit?",
+           'a' => "You will probably want to go to more events, and you may even join your local BEST group to organise events yourself."],
+          ['q' => "What if I am not accepted?",
+           'a' => "Do not give up. You can apply again in any later season (Winter, Spring, Summer or Autumn), or join BEST and take part in internal events."],
+          ['q' => "Can I get ECTS credits for a BEST event?",
+           'a' => "After the final examination you receive a BEST Certificate that describes the content of the course. Your home university decides whether it gives you credits for it."],
+        ];
+      @endphp
+
+      <div class="faq-list">
+        @foreach ($faqs as $f)
+          <details class="faq-item">
+            <summary>{{ $f['q'] }}</summary>
+            <p>{{ $f['a'] }}</p>
+          </details>
+        @endforeach
+      </div>
+
+      <a class="btn" href="#contact">Contact us</a>
+    </section>
+
 <section class="block contact" id="contact">
     <h2>Contact</h2>
 
