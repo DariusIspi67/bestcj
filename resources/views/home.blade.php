@@ -421,15 +421,15 @@
         @php
           $stories = [
             ['name' => 'Sabina Bucea', 'where' => 'City, Country', 'photo' => 'images/Sabina.jpg.jpeg',
-             'quote' => 'Replace this with a real story from a past participant.Replace this with a real story from a past participant.Replace this with a real story from a past participant.'],
+             'quote' => '„Un curs BEST înseamnă mult mai mult decât partea academică. De la activitățile organizate până la serile petrecute împreună cu ceilalți participanți, fiecare zi a fost diferită și plină de surprize. Am plecat cu prieteni din toate colțurile Europei și cu dorința de a participa la cât mai multe cursuri!”'],
             ['name' => 'Alexia Adam', 'where' => 'City, Country', 'photo' => 'images/alexia.jpeg',
-             'quote' => 'Replace this with a real story from a past participant.Replace this with a real story from a past participant.Replace this with a real story from a past participant.'],
+             'quote' => '„Mi-a plăcut enorm faptul că am putut combina învățatul cu explorarea unui oraș nou. Am vizitat locuri superbe, am încercat mâncăruri tradiționale și am cunoscut cultura locală alături de oameni minunați. A fost genul de experiență din care nu vrei să te mai întorci acasă!”'],
             ['name' => 'Catinca Iacob', 'where' => 'City, Country', 'photo' => 'images/catinca.jpeg',
-             'quote' => 'Replace this with a real story from a past participant.Replace this with a real story from a past participant.Replace this with a real story from a past participant.'],
+             'quote' => '„A fost prima mea experiență de acest gen și sincer nu știam exact la ce să mă aștept. Mi-am făcut curaj să aplic și a fost una dintre cele mai bune decizii! Am descoperit un oraș nou, am cunoscut oameni extraordinari și am învățat o mulțime de lucruri, atât în cadrul cursurilor, cât și despre mine.”'],
             ['name' => 'Student name', 'where' => 'City, Country', 'photo' => null,
-             'quote' => 'Replace this with a real story from a past participant.Replace this with a real story from a past participant.Replace this with a real story from a past participant.'],
+             'quote' => '„Nu mă așteptam ca în doar câteva zile să cunosc atât de mulți oameni din țări diferite și să ajung să mă simt atât de apropiat de ei. A fost o experiență care mi-a schimbat perspectiva asupra călătoriilor și mi-a demonstrat că uneori cele mai frumoase amintiri apar atunci când ieși din zona de confort.”'],
             ['name' => 'Student name', 'where' => 'City, Country', 'photo' => null,
-             'quote' => 'Replace this with a real story from a past participant.Replace this with a real story from a past participant.Replace this with a real story from a past participant.'],
+             'quote' => '„Cel mai mult mi-a plăcut atmosfera. Chiar dacă la început nu cunoșteam pe nimeni, am ajuns foarte repede să mă simt parte dintr-o comunitate. Toată lumea era deschisă, prietenoasă și dornică să descopere lucruri noi. BEST mi-a arătat cât de frumoasă poate fi experiența universitară dincolo de facultate.”'],
           ];
         @endphp
 
