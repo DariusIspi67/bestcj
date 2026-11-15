@@ -426,7 +426,7 @@
              'quote' => '„Mi-a plăcut enorm faptul că am putut combina învățatul cu explorarea unui oraș nou. Am vizitat locuri superbe, am încercat mâncăruri tradiționale și am cunoscut cultura locală alături de oameni minunați. A fost genul de experiență din care nu vrei să te mai întorci acasă!”'],
             ['name' => 'Catinca Iacob', 'where' => 'City, Country', 'photo' => 'images/catinca.jpeg',
              'quote' => '„A fost prima mea experiență de acest gen și sincer nu știam exact la ce să mă aștept. Mi-am făcut curaj să aplic și a fost una dintre cele mai bune decizii! Am descoperit un oraș nou, am cunoscut oameni extraordinari și am învățat o mulțime de lucruri, atât în cadrul cursurilor, cât și despre mine.”'],
-            ['name' => 'Student name', 'where' => 'City, Country', 'photo' => null,
+            ['name' => 'Alex', 'where' => 'City, Country', 'photo' => 'images/Tudor.jpg',
              'quote' => '„Nu mă așteptam ca în doar câteva zile să cunosc atât de mulți oameni din țări diferite și să ajung să mă simt atât de apropiat de ei. A fost o experiență care mi-a schimbat perspectiva asupra călătoriilor și mi-a demonstrat că uneori cele mai frumoase amintiri apar atunci când ieși din zona de confort.”'],
             ['name' => 'Student name', 'where' => 'City, Country', 'photo' => null,
              'quote' => '„Cel mai mult mi-a plăcut atmosfera. Chiar dacă la început nu cunoșteam pe nimeni, am ajuns foarte repede să mă simt parte dintr-o comunitate. Toată lumea era deschisă, prietenoasă și dornică să descopere lucruri noi. BEST mi-a arătat cât de frumoasă poate fi experiența universitară dincolo de facultate.”'],
